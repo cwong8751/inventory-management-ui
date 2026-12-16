@@ -152,3 +152,6 @@ Barcodes follow a 7+ character format: `ABCDM01`
 | `01` | unit number | 01–99, unique per size within a prefix |
 
 Valid examples: `BBKDM12`, `LLCDXL93`, `AACDS12`
+
+## License 
+All rights reserved.

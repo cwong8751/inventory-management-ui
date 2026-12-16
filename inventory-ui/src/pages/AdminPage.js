@@ -1,6 +1,6 @@
 import { useState, useEffect, useCallback } from 'react';
 
-const API = 'http://localhost:8080';
+const API = process.env.REACT_APP_BACKEND_API_URL || 'http://localhost:8080';
 const OPTS = { credentials: 'include' };
 
 function Modal({ title, onClose, children }) {
@@ -296,7 +296,7 @@ export default function AdminPage({ user, onLogout, onNavigate }) {
       </div>
 
       <footer className="server-info">
-        <div className="server-inner">Server: {API}</div>
+        <div className="server-inner">&copy; Inventory Management System</div>
       </footer>
     </div>
   );
