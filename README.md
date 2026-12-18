@@ -4,10 +4,6 @@ A full-stack inventory management system that uses barcode scanning to track clo
 
 ---
 
-<!-- DEMO GIF/VIDEO PLACEHOLDER -->
-<!-- Replace this comment with a gif or video embed, e.g.: -->
-<!-- ![Demo](docs/demo.gif) -->
-
 ---
 
 ## Background
@@ -18,7 +14,6 @@ Built for a family-owned small business to digitize their inventory workflow. Pr
 
 ## Architecture
 ![Architecture](images/inventory_architecture.png)
-<!-- ![Architecture](docs/architecture.png) -->
 
 ---
 
@@ -51,9 +46,10 @@ Built for a family-owned small business to digitize their inventory workflow. Pr
 
 ## Demo
 
-Live demo (web only): [link placeholder]
+**Note: currently the live demo is down due to an expried backend instance. 
+Live demo (web only): [https://inventory-management-ui-pi.vercel.app/](https://inventory-management-ui-pi.vercel.app/)
 
-Full system demo with hardware scanner: [link placeholder]
+<!-- Full system demo with hardware scanner: [link placeholder] -->
 
 > **Note:** Complete scanner integration requires a local WebSocket connection with a hardware device on the same network.
 
